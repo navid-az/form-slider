@@ -58,7 +58,7 @@ export function Slider({ children, validSections }: SliderType) {
     }, [sectionIndex]);
 
     return (
-        <section className="flex h-screen w-full flex-col items-center justify-center gap-4 transition-all duration-300 ease-in-out sm:gap-7">
+        <section className="flex h-max w-full flex-col items-center justify-center gap-4 transition-all duration-300 ease-in-out sm:gap-7">
             {children}
         </section>
     );
@@ -86,7 +86,7 @@ export function SliderBody({ children }: { children: React.ReactNode }) {
     return (
         <div
             ref={sliderBodyRef}
-            className={`relative flex h-full w-full transition-all duration-300 ease-in-out`}
+            className={`relative flex w-full transition-all duration-300 ease-in-out`}
         >
             {children}
         </div>
